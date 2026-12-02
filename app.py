@@ -60,7 +60,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 ADMIN_EMAILS = ["jashikasahu862@gmail.com", "yogesh@bminfotradegroup.com", "jashika.sahu@bminfotradegroup.com"]
-APP_URL = "[https://shift-roster-automation-nrg8ndrrz2jdtbml6txg4q.streamlit.app](https://shift-roster-automation-nrg8ndrrz2jdtbml6txg4q.streamlit.app)"
+APP_URL = "https://shift-roster-automation-nrg8ndrrz2jdtbml6txg4q.streamlit.app"
 
 @st.cache_resource
 def init_cosmos():
@@ -245,7 +245,7 @@ def add_audit_log_db(log_entry):
 
 EMPLOYEE_PASSWORDS = load_employee_passwords()
 
-SHIFTS_CHANNEL_WEBHOOK_URL = "[https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/18/workflows/ffcba37db5d5468f89bbc098423f59a8/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=QRmZcrd1Y0_c3jS07-xeeShidfh6C5EXsMfttncIGgU](https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/18/workflows/ffcba37db5d5468f89bbc098423f59a8/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=QRmZcrd1Y0_c3jS07-xeeShidfh6C5EXsMfttncIGgU)"
+SHIFTS_CHANNEL_WEBHOOK_URL = "https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/18/workflows/ffcba37db5d5468f89bbc098423f59a8/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=QRmZcrd1Y0_c3jS07-xeeShidfh6C5EXsMfttncIGgU"
 FULL_DAY_MIN_HOURS = 8
 STALE_PUNCH_HOURS = 20
 PUNCH_FILE = "punch_records.json"
@@ -288,6 +288,7 @@ header_html = f"""
 </div>
 """
 st.markdown(header_html, unsafe_allow_html=True)
+
 # ===================== FULL-PAGE LOGIN GATE =====================
 if not st.session_state.is_admin and st.session_state.logged_in_emp is None:
     st.markdown("<br>", unsafe_allow_html=True)
@@ -365,7 +366,7 @@ if not st.session_state.is_admin and st.session_state.logged_in_emp is None:
 # ==============================================================================
 
 def send_teams_approval_alert(req_data):
-    power_automate_url = "[https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/06/workflows/223fb75256a648a583e164237a0df6f5/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=WajEXJ2epD374Y8e9_VkfJNGgCyuCOpK-9UNNf8OgTI](https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/06/workflows/223fb75256a648a583e164237a0df6f5/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=WajEXJ2epD374Y8e9_VkfJNGgCyuCOpK-9UNNf8OgTI)"
+    power_automate_url = "https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/06/workflows/223fb75256a648a583e164237a0df6f5/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=WajEXJ2epD374Y8e9_VkfJNGgCyuCOpK-9UNNf8OgTI"
     payload = {
         "Employee": req_data['Employee'],
         "Date": req_data['Date'],
@@ -381,7 +382,7 @@ def send_teams_approval_alert(req_data):
         return False
 
 def send_to_teams(table_md, date_str):
-    teams_webhook_url = "[https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/28/workflows/8543139c99864356a3b0d9ad146131a0/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=-aClVdRv2_85uO0w8frt8O-qtJVX6aEnxiYeSmolQ8Q](https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/28/workflows/8543139c99864356a3b0d9ad146131a0/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=-aClVdRv2_85uO0w8frt8O-qtJVX6aEnxiYeSmolQ8Q)"
+    teams_webhook_url = "https://default43b2ab88f668409fba768db3e53453.ae.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/28/workflows/8543139c99864356a3b0d9ad146131a0/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=-aClVdRv2_85uO0w8frt8O-qtJVX6aEnxiYeSmolQ8Q"
     payload = {
         "type": "message",
         "attachments": [
@@ -389,7 +390,7 @@ def send_to_teams(table_md, date_str):
                 "contentType": "application/vnd.microsoft.card.adaptive",
                 "contentUrl": None,
                 "content": {
-                    "$schema": "[http://adaptivecards.io/schemas/adaptivecard.json](http://adaptivecards.io/schemas/adaptivecard.json)",
+                    "$schema": "http://adaptivecards.io/schemas/adaptivecard.json",
                     "type": "AdaptiveCard",
                     "version": "1.2",
                     "body": [
@@ -640,7 +641,7 @@ def send_punch_to_teams(rec, action):
                 "contentType": "application/vnd.microsoft.card.adaptive",
                 "contentUrl": None,
                 "content": {
-                    "$schema": "[http://adaptivecards.io/schemas/adaptivecard.json](http://adaptivecards.io/schemas/adaptivecard.json)",
+                    "$schema": "http://adaptivecards.io/schemas/adaptivecard.json",
                     "type": "AdaptiveCard",
                     "version": "1.2",
                     "body": [
@@ -723,23 +724,24 @@ if st.session_state.is_admin:
                 st.error("Passkeys do not match.")
 
     with st.sidebar.expander("👥 Manage Employees (Admin)"):
-        st.markdown("**➕ Add New Employee**")
-        new_emp_name = st.text_input("Full Name", placeholder="e.g. Rahul Sharma", key="add_emp_name")
-        new_emp_email = st.text_input("Work Email", placeholder="rahul@bminfotradegroup.com", key="add_emp_email")
-        new_emp_pass = st.text_input("Login Passkey", placeholder="e.g. Rahul@123", key="add_emp_pass")
-        new_emp_shift = st.selectbox(
-            "Regular Shift",
-            ["6:00 AM – 3:00 PM", "10:00 AM – 7:00 PM", "2:00 PM – 11:00 PM", "10:00 PM – 7:00 AM"],
-            index=1,
-            key="add_emp_shift"
-        )
-        new_emp_off = st.selectbox(
-            "Weekly Off",
-            ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            index=6,
-            key="add_emp_off"
-        )
-        if st.button("Add to Roster", type="primary", key="btn_add_emp"):
+        with st.form("add_emp_form", clear_on_submit=True):
+            st.markdown("**➕ Add New Employee**")
+            new_emp_name = st.text_input("Full Name", placeholder="e.g. Rahul Sharma")
+            new_emp_email = st.text_input("Work Email", placeholder="rahul@bminfotradegroup.com")
+            new_emp_pass = st.text_input("Login Passkey", placeholder="e.g. Rahul@123")
+            new_emp_shift = st.selectbox(
+                "Regular Shift",
+                ["6:00 AM – 3:00 PM", "10:00 AM – 7:00 PM", "2:00 PM – 11:00 PM", "10:00 PM – 7:00 AM"],
+                index=1
+            )
+            new_emp_off = st.selectbox(
+                "Weekly Off",
+                ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                index=6
+            )
+            submitted_add = st.form_submit_button("Add to Roster", type="primary")
+
+        if submitted_add:
             clean_name = new_emp_name.strip()
             clean_mail = new_emp_email.strip()
             clean_pw = new_emp_pass.strip()
