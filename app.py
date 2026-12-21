@@ -109,10 +109,10 @@ DEFAULT_EMPLOYEE_PASSWORDS = {
 DEFAULT_ROSTER_DATA = [
     {"Employee": "Deepak", "Email": "Deepak.bairwa@bminfotradegroup.com", "Regular Shift": "10:00 AM – 7:00 PM", "Weekly Off": "Sunday", "Status": "Working", "Replacement": "None"},
     {"Employee": "Jashika", "Email": "jashika.sahu@bminfotradegroup.com", "Regular Shift": "2:00 PM – 11:00 PM", "Weekly Off": "Thursday", "Status": "Working", "Replacement": "None"},
-    {"Employee": "Nitin", "Email": "nitin@bminfotradegroup.com", "Regular Shift": "6:00 AM – 3:00 PM", "Weekly Off": "Tuesday", "Status": "Working", "Replacement": "None"},
-    {"Employee": "Ruchi", "Email": "ruchi@bminfotradegroup.com", "Regular Shift": "10:00 AM – 7:00 PM", "Weekly Off": "Wednesday", "Status": "Working", "Replacement": "None"},
-    {"Employee": "Mayank", "Email": "mayank@bminfotradegroup.com", "Regular Shift": "10:00 PM – 7:00 AM", "Weekly Off": "Saturday", "Status": "Working", "Replacement": "None"},
-    {"Employee": "Ajeet", "Email": "ajeet@bminfotradegroup.com", "Regular Shift": "10:00 AM – 7:00 PM", "Weekly Off": "Sunday", "Status": "Working", "Replacement": "None"},
+    {"Employee": "Nitin", "Email": "nitin.jangir@bminfotradegroup.com", "Regular Shift": "6:00 AM – 3:00 PM", "Weekly Off": "Tuesday", "Status": "Working", "Replacement": "None"},
+    {"Employee": "Ruchi", "Email": "ruchi.sharma@bminfotradegroup.com", "Regular Shift": "10:00 AM – 7:00 PM", "Weekly Off": "Wednesday", "Status": "Working", "Replacement": "None"},
+    {"Employee": "Mayank", "Email": "mayank.mishra@bminfotradegroup.com", "Regular Shift": "10:00 PM – 7:00 AM", "Weekly Off": "Saturday", "Status": "Working", "Replacement": "None"},
+    {"Employee": "Ajeet", "Email": "ajeet.singh@bminfotradegroup.com", "Regular Shift": "10:00 AM – 7:00 PM", "Weekly Off": "Sunday", "Status": "Working", "Replacement": "None"},
     {"Employee": "Rajat Kumawat", "Email": "rajat.kumawat@bminfotradegroup.com", "Regular Shift": "2:00 PM – 11:00 PM", "Weekly Off": "Thursday", "Status": "Working", "Replacement": "None"}
 ]
 
